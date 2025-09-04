@@ -1,0 +1,10 @@
+{
+  "intents": [
+    { "name": "greeting", "examples": ["hi","hello","hey"], "responses": ["Hello — how can I help you today? You can report outages, check status, or get troubleshooting tips."] },
+    { "name": "internet", "examples": ["internet","wifi","network","no connection","no wifi","slow"], "responses": ["Try restarting your router. If it continues, give me your suburb and phone and I can log an outage for you."] },
+    { "name": "billing", "examples": ["bill","billing","payment","invoice"], "responses": ["For billing queries, please give your account number or check My Telkom app. Would you like a billing link?"] },
+    { "name": "signup", "examples": ["new connection","signup","new service","package"], "responses": ["We offer different packages. Tell me your primary use (streaming, gaming, work) and I’ll recommend a plan."] },
+    { "name": "technical", "examples": ["technical","support","help","error"], "responses": ["Please describe the issue. If it's a connectivity outage, include suburb and phone so I can log it."] }
+  ],
+  "fallback": ["Sorry, I didn't get that — please rephrase or say 'report outage' to log an issue."]
+}
